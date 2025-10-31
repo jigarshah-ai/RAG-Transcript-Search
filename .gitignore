@@ -1,0 +1,32 @@
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS files
+.DS_Store
+
+# Model/data artifacts
+*.joblib
+
+# Large media directories
+videos/
+audios/
+
+# Media files anywhere (safety net)
+*.mp3
+*.mp4
+*.mkv
+*.wav
+
+# Jupyter
+.ipynb_checkpoints/
+
